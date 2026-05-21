@@ -1,0 +1,5 @@
+# Simple Bash Prompt settings
+# Copied by install.sh to ~/.config/simple-bash-prompt/prompt.yml.
+time_format: "%H:%M"
+dir_style: "basename"
+show_exit: true
